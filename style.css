@@ -1,0 +1,102 @@
+* {
+    padding: 0;
+    margin: 0;
+    --primary-color1: #3f79f2;
+    --primary-color2: #f2f5f7;
+    --primary-color3: #004173;
+}
+
+body {
+    margin: 0 auto;
+    padding: 0;
+    margin-top: 3%;
+    background-image: url('https://www.wgbengenharia.com/wp-content/uploads/2024/07/seguranca-dos-colaboradores-1024x585.jpg');
+}
+
+title {
+    visibility: hidden;
+}
+
+.conteiner1 {
+    text-align: center;
+}
+
+.conteiner2 {
+    display: flex;
+    flex-direction: column;
+    line-height: 3.2;
+    background-color: var(--primary-color2);
+    max-width: 292px;
+    height: 353px;
+    border-radius: 21px;
+    margin: 0 auto;
+    box-shadow: 0 0 10px 0 white;
+}
+
+label {
+    flex-direction: initial;
+    display: flex;
+    margin: 0px 37px;
+    position: relative;
+    top: 4%;
+    color: var(--primary-color3);
+    font-weight: bold;
+}
+
+input {
+    max-width: 240px;
+    width: 213px;
+    height: 25px;
+    margin: 0 auto;
+    top: 3%;
+    position: relative;
+    margin-bottom: -10px;
+}
+
+.checkbox {
+    max-width: 40px;
+    width: 15px;
+    margin-top: 18px;
+    right: 101px;
+}
+
+.span1 {
+    line-height: 1.1;
+    text-align: left;
+    padding-left: 21%;
+}
+
+button {
+    max-width: 100px;
+    width: 90px;
+    height: 37px;
+    cursor: pointer;
+    margin: 0 auto;
+    background-color: var(--primary-color1);
+    color: var(--primary-color2);
+    font-weight: bold;
+    border-radius: 6px;
+    border: none;
+    margin-top: 32px;
+}
+
+.spansenha {
+    line-height: 2.6;
+    text-align: center;
+    font-weight: bold;
+    color: var(--primary-color3);
+}
+
+span,
+a {
+    text-decoration: none;
+    color: var(--primary-color3);
+    font-weight: bold;
+}
+
+img {
+    border-radius: 27px;
+    max-width: 320px;
+    width: 190px;
+    margin-bottom: 20px;
+}
